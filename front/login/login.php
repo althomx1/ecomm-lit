@@ -7,7 +7,6 @@
     $db = new Database();
     $pdo = $db->conn();
 
-    var_dump($pdo);
     
 
 ?>
@@ -43,7 +42,7 @@
                 <div class="links geist-regular sm-gap sm-gap">
 
                     <a href="" class="jungle-green no-deco">Ai uitat parola? Apasa aici</a>
-                    <a href="../signup/signup.php" class="jungle-green no-deco">Nu ai inca un cont? Inregistreaza-te aici!</a>
+                    <a href="/signup" class="jungle-green no-deco">Nu ai inca un cont? Inregistreaza-te aici!</a>
                     
                 </div>
 

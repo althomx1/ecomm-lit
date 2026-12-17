@@ -12,7 +12,13 @@ switch($uri){
         require __DIR__.'/../../front/login/login.php';
         break;
     case "/main":
-        require __DIR__.'/../../front/signup/signup.php';
+        require __DIR__.'/../../front/main/index.php';
+        break;
+    case "/admin":
+        require __DIR__.'/../../admin/login/login.php';
+        break;
+    case "/admin/dashboard":
+        require __DIR__.'/../../admin/dashboard/dashboard.php';
         break;
     default:
         http_response_code(404);

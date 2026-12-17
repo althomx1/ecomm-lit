@@ -1,0 +1,41 @@
+
+nav { 
+
+    display: flex;
+    min-height: 7vh;
+    justify-content: flex-end;
+    align-items: center;
+    margin-right: 32px;
+
+}
+ul { 
+
+    list-style: none;
+    display: flex;
+
+}
+
+.nav-links {
+
+    display: flex;
+    flex-direction: row;
+    gap: 18px;
+
+}
+
+.hero{
+    padding: 12px;
+    margin-left: 32px;
+}
+
+
+
+.products-wrapper{
+
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+
+

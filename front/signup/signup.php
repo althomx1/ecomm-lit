@@ -24,7 +24,7 @@
                 <h2 class="inter-semibold xl-font">Bine ai venit!</h2>
                 <div class="form-wrapper xl-gap">
 
-                    <form action="/back/form-handlers/login.php" method="POST">
+                    <form action="/back/form-handlers/signup.php" method="POST">
                         <label class="sora-reg sm-font">Nume de utilizator</label>
                         <input name = "username">
                         <br/><br/>
@@ -57,6 +57,7 @@
                     class = "half"
               
                  /> 
+                <div class="product-title-wrapper"></div>
 
             </div>
    
